@@ -1,3 +1,5 @@
+
+
 AI Scribe is a FastAPI-based backend service that transcribes meeting audio recordings locally using faster-whisper (large-v3-turbo) with CUDA/FP16 acceleration,
 then passes the resulting transcript to the Google Gemini API to extract structured, 
 Pydantic-validated JSON containing meeting summaries, decisions, and action items.
